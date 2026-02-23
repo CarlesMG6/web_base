@@ -25,7 +25,7 @@ const SERVICES = [
   {
     title: "App",
     description:
-      "La app de GUEROS reúne todo: entrenamiento, dieta y comunidad. Es tu herramienta central para avanzar y mantenerte motivado/a.",
+      "La app de VECTOR reúne todo. Es tu herramienta central para avanzar y mantenerte motivado/a.",
     image: "/images/app_phone_mockup.webp",
     imgContain: true,
   },
@@ -34,7 +34,7 @@ const SERVICES = [
 export default function ServicesSection() {
   return (
     <section id="servicios-section" className="w-full flex flex-col items-center py-16 bg-background text-foreground mb-36 md:mb-28">
-      <h2 className="text-4xl xl:text-6xl font-semibold leading-tight font-montserrat max-w-xl text-center">¿Qué ofrecemos?</h2>
+      <h2 className="text-4xl xl:text-6xl font-semibold leading-tight max-w-xl text-center">¿Qué ofrecemos?</h2>
       <p className="md:w-full w-10/12 text-md text-center mb-8 max-w-2xl">
         Descubre cómo podemos ayudarte a transformar tu vida: entrenamiento personalizado, dieta flexible, motivación constante y una app que lo une todo.
       </p>

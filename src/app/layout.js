@@ -1,12 +1,14 @@
-import { Geist, Geist_Mono, Inter } from "next/font/google";
+import { Geist, Geist_Mono, Montserrat } from "next/font/google";
 import { Analytics } from "@vercel/analytics/react";
 import "./globals.css";
-import { SITE_URL,
+import {
+  SITE_URL,
   SITE_ICON,
   SITE_APPLE_ICON,
   SITE_THEME_COLOR,
-  SEO_CONFIG, 
-  SITE_CONFIG } from "./config";
+  SEO_CONFIG,
+  SITE_CONFIG
+} from "./config";
 
 /* fonts */
 const geistSans = Geist({
@@ -19,8 +21,8 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-const inter = Inter({
-  variable: "--font-inter",
+const montserrat = Montserrat({
+  variable: "--font-montserrat",
   subsets: ["latin"],
   weight: ["400", "700", "900"],
 });
@@ -82,7 +84,7 @@ export default function RootLayout({ children }) {
   return (
     <html lang={SITE_CONFIG.language}>
       <body
-        className={`${geistSans.variable} ${geistMono.variable} ${inter.variable}`}
+        className={`${montserrat.variable}`}
       >
         {children}
 

@@ -9,12 +9,12 @@ export default function Header() {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <header className={`fixed w-full ${isOpen ? 'bg-white' : 'bg-background'} top-0 left-0 z-50 h-20`}>
+    <header className={`fixed w-full bg-background top-0 left-0 z-50 h-20`}>
       {/* Cabecera principal */}
       <div className="mx-auto w-full px-6 py-8 flex flex-row items-center h-full">
         {/* Mobile menu button */}
         <button
-          className={`xl:hidden p-2 rounded-md  z-50 transition-colors duration-300 ${isOpen ? 'text-black' : 'text-foreground'}`}
+          className={`xl:hidden p-2 rounded-md  z-50 transition-colors duration-300 text-primary`}
           onClick={() => setIsOpen(!isOpen)}
           aria-label="Toggle menu"
         >
@@ -50,7 +50,7 @@ export default function Header() {
         >
           <Image
             src="/images/logo_transparent.webp"
-            alt="Logo de Gueros Fitness"
+            alt="Logo de VECTOR"
             width={160}         
             height={40}
             className="h-10 w-auto md:h-12 object-contain" 
@@ -62,7 +62,7 @@ export default function Header() {
 
       {/* Mobile dropdown */}
       {isOpen && (
-        <div className="fixed left-0 right-0 z-40 bg-white text-black flex flex-col items-center justify-center transition-colors duration-300" style={{ top: '4rem', height: 'calc(100vh - 5rem)' }}>
+        <div className="fixed left-0 right-0 z-40 bg-background text-primary flex flex-col items-center justify-center transition-colors duration-300" style={{ top: '4rem', height: 'calc(100vh - 5rem)' }}>
           <nav className="w-full h-full flex flex-col items-center justify-center">
             <ul className="flex flex-col items-center justify-center gap-8">
               {NAVIGATION_LINKS.map((link) => (

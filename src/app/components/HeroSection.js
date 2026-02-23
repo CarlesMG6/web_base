@@ -4,10 +4,10 @@ export default function HeroSection() {
   return (
     <>
       <PromoPopup />
-      <section id="hero-section" className="w-full min-h-11/12 flex flex-col lg:flex-row items-stretch bg-background text-foreground mb-36 md:mb-28">
+      <section id="hero-section" className="w-full min-h-screenº flex flex-col lg:flex-row items-stretch bg-background text-foreground mb-36 md:mb-28">
         {/* Mobile: imagen arriba, luego contenido */}
         <div className="w-full lg:w-1/2 flex flex-col lg:justify-center items-center px-4 lg:px-16 gap-8 mx-auto order-2 lg:order-1">
-          <h2 className="text-4xl xl:text-6xl font-semibold leading-tight font-montserrat max-w-xl text-center lg:text-left" style={{fontFamily: 'Montserrat, var(--font-montserrat), sans-serif'}}>
+          <h2 className="text-4xl xl:text-6xl text-primary font-semibold leading-tight max-w-xl text-center lg:text-left">
             Cuida tu cuerpo, transforma tu vida
           </h2>
           <p className="text-base xl:text-xl text-primary max-w-xl text-center lg:text-left">
@@ -20,10 +20,10 @@ export default function HeroSection() {
                 const el = document.getElementById("planes-section");
                 if (el) el.scrollIntoView({ behavior: "smooth" });
               }}
-              className="mt-4 rounded-full text-lg font-semibold shadow-lg hover:scale-110 hover:shadow-xl transition-all inline-block text-white py-4 px-8 relative overflow-hidden focus:outline-none"
+              className="mt-4 rounded-full text-lg font-semibold shadow-lg hover:scale-110 hover:shadow-xl transition-all inline-block py-4 px-8 relative overflow-hidden focus:outline-none"
               style={{ position: "relative", background: "var(--color-accent-gradient)" }}
             >
-              <span className="relative z-10 text-background">¡Empieza ahora!</span>
+              <span className="relative z-10 text-accent-contrast">¡Empieza ahora!</span>
               {/* Brillo animado */}
               <span
                 className="absolute top-0 left-0 h-full w-full pointer-events-none"
@@ -42,11 +42,12 @@ export default function HeroSection() {
         <div className="w-full lg:w-1/2 flex items-center justify-center relative order-1 lg:order-2 mb-2 lg:mb-0">
           <div className="relative w-full flex items-center justify-center">
             <img
-              src="/images/hero_man_training_outside.webp"
+              // src="/images/hero/c4e3ae51-b60d-4a65-a72c-cdbfe28f0446-removebg-preview.png"
+              src="/images/hero/fe2ecbe1-672f-46ff-868f-e58ef3ef25e5-removebg-preview.png"
               alt="Hombre entrenando al aire libre"
-              className="object-contain"
+              className="object-cover lg:aspect-square aspect-video"
               style={{
-                height: '100%',
+                height: '60%',
                 width: 'auto',
                 position: 'relative',
                 zIndex: 1,

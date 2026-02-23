@@ -58,7 +58,7 @@ export default function Plan({
         </div>
       )}
       {/* Título */}
-      <h2 className={`text-2xl font-bold font-montserrat ${titleClasses}`}>{title}</h2>
+      <h2 className={`text-2xl font-bold ${titleClasses}`}>{title}</h2>
       {/* Descripción */}
       <p className={`text-base ${descriptionClasses}`}>{description}</p>
       {/* Features */}

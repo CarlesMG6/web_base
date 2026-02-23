@@ -68,7 +68,7 @@ export default function AboutUsSection() {
       {/* Nuestra historia */}
       <AboutBlock
         title="Nuestra historia"
-        text="Gueros Fitness surge de la experiencia personal de nuestro fundador, quien tras superar el bullying y la inseguridad, decidió dedicar su vida a ayudar a otros a transformar su físico y su salud. Cada transformación es una historia de superación y confianza."
+        text="VECTOR surge de la experiencia personal de nuestro fundador, quien tras superar el bullying y la inseguridad, decidió dedicar su vida a ayudar a otros a transformar su físico y su salud. Cada transformación es una historia de superación y confianza."
         imgMain={aboutImages[4]}
         imgMini={aboutImages[0]}
         reverse={false}

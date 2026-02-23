@@ -2,20 +2,20 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
   :root {
-    --color-background: #1a1612;
-    --color-foreground: #f5f3f0;
+    --color-background: #d4d4d4;
+    --color-foreground: #f9f9f9;
+    --color-primary: #252525;
+    --color-primary-mute: #7c7c7c;
     --color-accent: #E8C056;
-    --color-accent-contrast: #1a1612;
+    --color-accent-contrast: #252525;
     --color-accent-gradient: linear-gradient(75deg, #E8C056 0%, #fbe173 25%, #e9bf51 50%, #fee78a 75%, #ecc556 100%);
-    --color-primary: #f5f3f0;
     --color-primary-foreground: #2a2520;
-    --color-primary-mute: #5a4f47;
     --color-primary-foreground-mute: #e7e4dd;
     --color-secondary: #9a8f87;
     --color-secondary-foreground: #d4cfc5;
     --color-secondary-mute: #2a2520;
     --color-secondary-foreground-mute: #e7e4dd;
-    --font-inter: Inter, Arial, Helvetica, sans-serif;
+    --font-montserrat: Montserrat, Arial, Helvetica, sans-serif;
   }
 
     @theme {
@@ -32,7 +32,7 @@
       --color-secondary-foreground: var(--color-secondary-foreground);
       --color-secondary-mute: var(--color-secondary-mute);
       --color-secondary-foreground-mute: var(--color-secondary-foreground-mute);
-      --font-inter: var(--font-inter);
+      --font-montserrat: var(--font-montserrat);
     }
 
 html,
@@ -41,7 +41,7 @@ body {
   overflow-x: hidden;
   color: var(--color-foreground);
   background: var(--color-background);
-  font-family: var(--font-inter);
+  font-family: var(--font-montserrat);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   /* 🔒 Forzar esquema oscuro global */

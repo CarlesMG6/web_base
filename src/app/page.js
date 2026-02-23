@@ -28,12 +28,12 @@ export default function Home() {
       <SEOContent />
       <Header/>
       <div className="w-full pt-20">
-      <HeroSection />
-      {/* <PlanSection /> */}
-      <ServicesSection />
-      <TestimonialsSection />
-      <FAQs />
-      <AppPromo />
+        <HeroSection />
+        {/* <PlanSection /> */}
+        <ServicesSection />
+        <TestimonialsSection />
+        <FAQs />
+        <AppPromo />
       </div>
       <Footer />
     </div>

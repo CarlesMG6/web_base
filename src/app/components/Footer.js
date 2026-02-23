@@ -52,7 +52,7 @@ export default function Footer() {
         </div>
       </div>
       <hr className="w-full max-w-3xl border-t border-primary/10" />
-      <div className="text-xs text-secondary">© {new Date().getFullYear()} GUEROS. Todos los derechos reservados.</div>
+      <div className="text-xs text-secondary">© {new Date().getFullYear()} VECTOR. Todos los derechos reservados.</div>
     </footer>
   );
 }

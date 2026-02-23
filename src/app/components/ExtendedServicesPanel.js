@@ -35,7 +35,7 @@ const EXTENDED_SERVICES = [
   {
     title: "App",
     image: "/images/app_phone_mockup.webp",
-    description: `La app de GUEROS reúne todo: entrenamiento, dieta y comunidad. Es tu herramienta central para avanzar y mantenerte motivado/a.
+    description: `La app de VECTOR reúne todo. Es tu herramienta central para avanzar y mantenerte motivado/a.
 
 - Acceso a rutinas y dieta
 - Comunidad y motivación

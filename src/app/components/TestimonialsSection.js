@@ -17,14 +17,14 @@ const testimonials = [
     name: "Anas",
     beforeImage: "/images/testimonials_anas_before.jpeg",
     afterImage: "/images/testimonials_anas_after.jpeg",
-    text: "Siempre me había costado mantener el peso, con GUEROS he conseguido mantener e incluso ganar peso, ganando mucho músculo en el proceso."
+    text: "Siempre me había costado mantener el peso, con VECTOR he conseguido mantener e incluso ganar peso, ganando mucho músculo en el proceso."
   },
   {
     id: 3,
     name: "Dani G.",
     beforeImage: "/images/testimonials_dani_before.jpeg",
     afterImage: "/images/testimonials_dani_after.jpeg",
-    text: "Gracias a GUEROS estoy construyendo el cuerpo que siempre quise."
+    text: "Gracias a VECTOR estoy construyendo el cuerpo que siempre quise."
   }
 ];
 
@@ -49,7 +49,7 @@ export default function TestimonialsSection() {
   return (
     <section className="w-full py-16 md:py-24 bg-background text-foreground overflow-hidden mb-36 md:mb-28">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-12 items-center">
-        <h2 className="text-4xl xl:text-6xl font-semibold leading-tight font-montserrat max-w-3xl text-center mx-auto mb-4">
+        <h2 className="text-4xl xl:text-6xl font-semibold leading-tight max-w-3xl text-center mx-auto mb-4">
           Transformaciones Reales
         </h2>
         <p className="text-md text-center max-w-2xl mx-auto">

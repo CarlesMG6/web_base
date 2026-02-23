@@ -55,8 +55,8 @@ const PLANS = [
       "Guía nutricional",
       "1 revisión mensual",
       "2 consultas gratuitas",
-      "Acceso app 'GUEROS'",
-      "Acceso grupo 'GUEROS'",
+      "Acceso app 'VECTOR'",
+      "Acceso grupo 'VECTOR'",
     ],
     image: "/images/hero_man_training_outside.webp",
     highlight: true,
@@ -93,7 +93,7 @@ const PLANS = [
       "Nutricionista a tu disposición",
       "Contacto exclusivo todos los días del año",
       "Consultas ilimitadas",
-      "Acceso app 'GUEROS'",
+      "Acceso app 'VECTOR'",
       "Acceso grupo privado con toda la comunidad VIP",
     ],
     image: "/images/hero_man_training_outside.webp",
@@ -154,7 +154,7 @@ export default function PlanSection() {
   const [dropdownOpen, setDropdownOpen] = useState(false);
   return (
     <section id="planes-section" className="w-full flex flex-col items-center relative bg-background text-foreground mb-36 md:mb-28">
-      <h2 className="text-4xl xl:text-6xl font-semibold leading-tight font-montserrat max-w-xl text-center">Nuestros planes</h2>
+      <h2 className="text-4xl xl:text-6xl font-semibold leading-tight max-w-xl text-center">Nuestros planes</h2>
       <p className="w-10/12 md:w-full mb-12 text-base xl:text-lg text-center max-w-md">Escoge el plan que mejor se adapte a ti para conseguir un cambio increíble</p>
 
       {/* Switch de periodos: custom dropdown solo mobile, toggle desktop */}
